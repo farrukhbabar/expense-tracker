@@ -1,0 +1,136 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("expnsTrac\ pic.jpg");
+    background-size: cover;
+
+}
+.container{
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0px 20px 0px;
+    /* height: 50vh;
+    width: 50%; */
+}
+.container2{
+    border: 2px solid black;
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: #E0E2DB;
+}
+h2{
+    font-size: 30px;
+    margin: 0px 0px 10px 0px;
+    text-align: center;
+}
+.totalBalance{
+   
+    margin: 0px 0px 10px 0px;
+    background-color: #D2D4C8;
+    width: 50%;
+    text-align: center;
+}
+#totalMoney{
+    font-size: 45px;
+}
+.showMoney{
+   
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+}
+.income , .expense{
+    font-size: 30px;
+    
+}
+.div{
+    background-color: #D2D4C8; 
+    width: 130px;
+    padding: 10px;
+    text-align: center;
+    border-radius:10px ;
+}
+.transactionHistory{
+   
+    margin: 20px 0px 10px 0px;
+}
+.itemList{
+    /* border: 1px solid black; */
+    list-style: none;
+    margin: 10px;
+    font-size: 25px;
+    padding: 5px;
+    border-radius:7px;
+    display: flex;
+    background-color: rgba(85, 94, 90, 0.4);
+}
+.items{
+    display: inline;
+    width: 93%;
+    display: flex;
+    justify-content: space-between;
+}
+.dlt-Btn{
+    font-size: 20px;
+    width:20px;
+    margin: 0px 0px 0px 7px;
+    border-radius: 9px;
+    border: none;
+    cursor: pointer;
+    background-color:#8B2635;
+    color: white;
+}
+.dlt-Btn:hover{
+    background-color: #a92035;
+}
+.transaction{
+   
+    padding: 2px;
+    margin: 5px 0px 0px 0px;
+}
+.addText,.addAmount{
+    font-size: 20px;
+    margin: 15px 0px 0px 0px;
+}
+#inputText{
+    width: 100%;
+    font-size: 20px;
+    margin: 5px 0px 0px 0px;
+    padding: 5px;
+    background-color: rgba(85, 94, 90, 0.1);
+    border: none;
+    
+}
+#inputAmount{
+        width: 100%;
+        font-size: 20px;
+        margin: 5px 0px 0px 0px;
+        padding: 5px;
+        background-color: rgba(85, 94, 90, 0.1);
+        border: none;
+    
+}
+#btn{
+    width: 100%;
+    font-size: 20px;
+    padding: 5px;
+    margin: 20px 0px 0px 0px;
+    cursor: pointer;
+    background-color:#8B2635;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+#btn:hover{
+    background-color: #a92035;
+}

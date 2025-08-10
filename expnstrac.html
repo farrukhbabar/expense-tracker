@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="expnstrac.css">
+</head>
+<body>
+    <div class="container">
+        
+
+        <div class="container2">
+            <h2>Expense Tracker</h2>
+            
+            <div class="totalBalance">
+              <h4>Your Balance</h4>
+               <p id="totalMoney">$100</p> 
+           </div>
+
+           <div class="showMoney">
+
+            <div class="div">
+                <h4>INCOME</h4>
+                <p class="income">$100</p>
+            </div>
+            <div class="div">
+                <h4>EXPENSE</h4>
+                <p class="expense">$40</p>
+            </div>
+
+        </div>
+
+        <div class="transactionHistory">
+            <h3>History</h3>
+            <ul id="list">
+                <li class="itemList">
+                    <p class="items">cash <span>$400</span></p>
+                    <button class="dlt-Btn">x</button>
+                </li>
+                
+            </ul>
+
+        </div>
+
+        <div class="transaction">
+            <h3>Add New Transaction</h3>
+            <form id="form">
+
+                <div class="addText">
+                    <label for="inputText">Catogery</label> <br>
+                    <input type="text" id="inputText" placeholder="Enter Text...">
+                </div>
+
+                <div class="addAmount">
+                    <label for="inputAmount">Amount <br>(negative-expense, positive-income)</label> <br>
+                    <input type="number" id="inputAmount" placeholder="Enter Amount..."/>
+                </div>
+
+                <button id="btn">Add Transaction</button>
+
+            </form>
+        </div>
+    </div>
+    </div>
+    
+    <script src="expnstrac.js"></script>
+</body>
+</html>
